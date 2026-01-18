@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Database (keep it local, don't upload to GitHub)
+atb_market.db
+
+# Temporary scraping data
+atb_products_store_*_raw.json
+atb_products_store_*_unique.json
+cities_unique.json
+atb_catalog_file.html
+data_store_*/
+
+# IDE settings
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
